@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="bn"><head><meta charset="utf-8"><title>Alfidex – Shop Smart, Live Better.</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="icon" href="assets/logo-small.png">
+<link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css"></head><body>
+<header><div class="w"><div class="hr"><img class="lg" alt="Alfidex লোগো" src="assets/logo-small.png"><div class="bn">ALFIDEX<small>Shop Smart, Live Better.</small></div><span class="sp"></span><button class="cb" id="cb" aria-label="কার্ট">🛒 কার্ট<i id="cn">0</i></button></div>
+<div class="sr"><input id="s" type="search" placeholder="পণ্য খুঁজুন…"></div></div></header>
+<main class="w">
+<section class="hero"><h1>ঘরে বসে বিশ্বস্ত কেনাকাটা</h1><p>অরিজিনাল পণ্য, সাশ্রয়ী দাম, পণ্য হাতে পেয়ে টাকা দিন।</p><a href="#pl">পণ্য দেখুন</a></section>
+<div class="tr"><span>✔ অরিজিনাল পণ্য</span><span>💵 ক্যাশ অন ডেলিভারি</span><span>🚚 সারাদেশে ডেলিভারি</span></div>
+<div class="ds" id="demo">DEMO মোড: Supabase যুক্ত না থাকায় নমুনা পণ্য দেখানো হচ্ছে। এগুলো থেকে অর্ডার নেওয়া যাবে না।</div>
+<h2>ক্যাটাগরি</h2><div class="cats" id="cats"></div>
+<h2 id="pl">পণ্য</h2><div class="g" id="g"></div>
+<footer>© Alfidex · alfidex.com<br>পেমেন্ট: ক্যাশ অন ডেলিভারি</footer>
+</main>
+<div id="co" class="hide" style="position:fixed;inset:0;z-index:12;background:var(--bg);overflow:auto;padding-top:env(safe-area-inset-top,0px)"><div class="w"><div class="fm">
+<h2>অর্ডার ফর্ম <button class="sm" id="cx" type="button">← ফিরে যান</button></h2>
+<div class="bx" id="os"></div><div id="cm"></div>
+<label>সম্পূর্ণ নাম *</label><input id="f_name" autocomplete="name">
+<label>মোবাইল নম্বর *</label><input id="f_phone" inputmode="tel" placeholder="01XXXXXXXXX" autocomplete="tel">
+<label>বিকল্প নম্বর (ঐচ্ছিক)</label><input id="f_alt" inputmode="tel">
+<label>বিভাগ *</label><select id="f_div"><option>ঢাকা</option><option>চট্টগ্রাম</option><option>রাজশাহী</option><option>খুলনা</option><option>বরিশাল</option><option>সিলেট</option><option>রংপুর</option><option>ময়মনসিংহ</option></select>
+<label>জেলা *</label><input id="f_dis"><label>উপজেলা *</label><input id="f_upa"><label>থানা (প্রয়োজনে)</label><input id="f_tha">
+<label>ইউনিয়ন বা এলাকার নাম *</label><input id="f_uni">
+<label>গ্রাম/মহল্লা, রোড ও বাসার সম্পূর্ণ ঠিকানা *</label><textarea id="f_adr" rows="3"></textarea>
+<div class="msg">পেমেন্ট: ক্যাশ অন ডেলিভারি। পণ্য হাতে পেয়ে টাকা দেবেন।</div>
+<button class="ck" id="pl2" type="button">অর্ডার নিশ্চিত করুন</button></div></div></div>
+<a class="wa" href="https://wa.me/8801577069149" target="_blank" rel="noopener">WhatsApp</a>
+<div id="sh"></div>
+<aside id="dr"><div class="dh">আপনার কার্ট <button id="x" aria-label="বন্ধ">×</button></div><div id="ci"></div>
+<div class="df"><select id="z"><option value="in">ঢাকার ভেতরে</option><option value="out">ঢাকার বাইরে</option></select>
+<div class="rw"><span>পণ্যের মূল্য</span><span id="sb"></span></div><div class="rw"><span>ডেলিভারি চার্জ </span><span id="dl"></span></div><div class="rw t"><span>সর্বমোট</span><span id="tt"></span></div>
+<button class="ck" id="ck">অর্ডার করুন</button></div></aside>
+<script src="js/config.js"></script><script src="js/db.js"></script><script src="js/app.js"></script></body></html>

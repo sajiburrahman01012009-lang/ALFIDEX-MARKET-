@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="bn"><head><meta charset="utf-8"><title>Alfidex Admin</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="robots" content="noindex,nofollow">
+<link rel="icon" href="assets/logo-small.png"><link rel="stylesheet" href="css/style.css"></head><body>
+<div class="w">
+<div class="hr"><img class="lg" alt="" src="assets/logo-small.png"><div class="bn">Alfidex Admin</div><span class="sp"></span><button class="sm r hide" id="lo">লগআউট</button></div>
+<div id="m"></div>
+<div id="login" class="bx fm"><h2>অ্যাডমিন লগইন</h2>
+<label>ইমেইল</label><input id="u" type="email" autocomplete="username"><label>পাসওয়ার্ড</label><input id="pw" type="password" autocomplete="current-password">
+<button class="ck" id="li">লগইন</button></div>
+<div id="app" class="hide">
+<div class="tabs"><button class="sm" data-t="o">অর্ডার</button><button class="sm" data-t="p">পণ্য</button><button class="sm" data-t="s">ডেলিভারি চার্জ</button></div>
+<div id="to"></div>
+<div id="tp" class="hide"><div class="bx fm"><h2 id="ph">নতুন পণ্য</h2><input type="hidden" id="pid">
+<label>নাম</label><input id="pn"><label>বিবরণ</label><textarea id="pd" rows="2"></textarea>
+<label>ক্যাটাগরি</label><select id="pc"><option value="Gadgets">Gadgets</option><option value="Food">Food</option><option value="Fashion">Fashion & Style</option><option value="Books">Books</option></select>
+<label>বিক্রয়মূল্য</label><input id="pp" type="number" inputmode="numeric"><label>আগের মূল্য (ঐচ্ছিক)</label><input id="po" type="number" inputmode="numeric">
+<label>স্টক (সংখ্যা)</label><input id="ps" type="number" inputmode="numeric"><label>ছবি</label><input id="pf" type="file" accept="image/*">
+<label><input type="checkbox" id="pop" style="width:auto"> জনপ্রিয় পণ্য</label>
+<button class="ck" id="sv">সংরক্ষণ করুন</button></div><div id="pl"></div></div>
+<div id="ts" class="hide bx fm"><h2>ডেলিভারি চার্জ</h2><label>ঢাকার ভেতরে</label><input id="di" type="number" inputmode="numeric"><label>ঢাকার বাইরে</label><input id="do" type="number" inputmode="numeric"><button class="ck" id="sd">সংরক্ষণ করুন</button></div>
+</div></div>
+<script src="js/config.js"></script><script src="js/db.js"></script><script src="js/admin.js"></script></body></html>
